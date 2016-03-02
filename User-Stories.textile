@@ -1,4 +1,4 @@
-#User Story 1
+**User Story 1**
 **Card:** As a user I want to be dealt a hand of cards so that I can determine my options for black jack.  
 **Conversation:** Requirements necessary to deal cards
    - A Deck of 52 cards
@@ -7,7 +7,7 @@
 **Confirmation:** To test this we will initialize several games of Black Jack. If the player is dealt two face up cards
      and the dealer has two cards (one face up, one face down) that are different each time, then the goal is met.
 
-#User Story 2
+**User Story 2**
 **Card:** As a user I want to have the options to hit, stay, double down, split, or fold so that I can play black jack as per the rules.
 **Conversation:** Requirements for the options to be implemented
    - Functions to determine if the option selected is possible
@@ -20,4 +20,16 @@
    - A fold function to quit the current round
 **Confirmation:** In order to test this we will play several games of Black Jack and attempt to use each option, if the attempts are successful then the goal is accomplished.
 
-#User Story 3
+**User Story 3**
+**Card:** As a user I want the dealer to play by the rules of black jack, so that I can play black jack as per the rules.
+**Conversation:** Rules for the dealer
+   - Dealer hits until his hand is >= 17
+       If the dealer has an Ace, he will count it as low and hit again
+   Requirements for these rules
+   - A function to determine the total of the dealer's hand
+   - A function to stop the round when the dealer's total is >= 17
+**Confirmation:** To test this we will play against the dealer for a few rounds to make sure that he keeps hitting until his hand is worth 17 or more.
+
+**User Story 4**
+**Card:** As a user I want to be able to place a bet in order to give the game more of an incentive to win
+**Conversation:** 
