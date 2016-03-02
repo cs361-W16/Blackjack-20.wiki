@@ -1,0 +1,23 @@
+#User Story 1
+**Card:** As a user I want to be dealt a hand of cards so that I can determine my options for black jack.  
+**Conversation:** Requirements necessary to deal cards
+   - A Deck of 52 cards
+   - A shuffle function for the deck
+   - A deal function that gives two cards two the dealer (one face up) and two to the player  
+**Confirmation:** To test this we will initialize several games of Black Jack. If the player is dealt two face up cards
+     and the dealer has two cards (one face up, one face down) that are different each time, then the goal is met.
+
+#User Story 2
+**Card:** As a user I want to have the options to hit, stay, double down, split, or fold so that I can play black jack as per the rules.
+**Conversation:** Requirements for the options to be implemented
+   - Functions to determine if the option selected is possible
+   - A button for each option
+   - Function to determine if two cards are of equal rank
+   - A hit function to add a card to the user's hand)
+   - A stay function to switch to the dealer's turn until the round is over
+   - A double down function to double the player's bet
+   - A split function to put one of the player's cards into another hand (and then add a card to each hand)
+   - A fold function to quit the current round
+**Confirmation:** In order to test this we will play several games of Black Jack and attempt to use each option, if the attempts are successful then the goal is accomplished.
+
+#User Story 3
