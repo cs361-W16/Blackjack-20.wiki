@@ -32,4 +32,9 @@
 
 **User Story 4**
 **Card:** As a user I want to be able to place a bet in order to give the game more of an incentive to win
-**Conversation:** 
+**Conversation:** Requirements for this to happen
+    - A function to keep track of the user's money
+    - A function to determine if the user has enough dough (can't bet what you don't have)
+    - A function to add or subtract money from the user
+    - A button that allows the user to choose how much money to bet
+**Confirmation:** To determine if this works we will place several different bets and examine if they work as expected. Such as if I bet too much money the game should prompt the user and request another bet.
